@@ -80,16 +80,17 @@ Algorithmic bias refers to systematic and repeatable errors in a computer system
 
 In choosing a model for evaluating candidate profiles, several key considerations were taken into account to ensure the most objective and effective findings:
 
-- **OpenAI's ChatGPT (GPT-3.5):**
-  - **Parameters:** 175 billion
-  - **Rationale:** Offers robust NLP capabilities, making it adept at processing complex evaluation criteria. It is ideal for prompt-based evaluations requiring detailed textual analysis and structured outputs.
+- **OpenAI ChatGPT (Model tbd):**
+  - **Parameters:**
+  - **Rationale:** Offers robust Natural Language Processing (NLP) capabilities, making it adept at processing complex evaluation criteria. It is ideal for prompt-based evaluations requiring detailed textual analysis and structured outputs.
 
-- **Google's Gemini (DeepMind Model):**
-  - **Rationale:** Known for cutting-edge performance in language understanding, this model is suitable for nuanced interpretations of the evaluation prompts, ensuring comprehensive analysis.
+- **Google Gemini (Model tbd):**
+  - **Parameters:**
+  - **Rationale:** Known recently for cutting-edge performance in language understanding, this model is suitable for nuanced interpretations of the evaluation prompts, ensuring comprehensive analysis.
 
-- **EleutherAI's GPT-NeoX:**
-  - **Parameters:** Configurations up to 20 billion
-  - **Rationale:** This open-source model provides flexibility for local deployment, addressing privacy concerns while offering significant computational capabilities for large-scale text analysis.
+- **Third Model tbd**
+  - **Parameters:**
+  - **Rationale:**
 
 **Selection Criteria:**
 
